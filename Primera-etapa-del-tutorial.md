@@ -1,0 +1,1 @@
+En cuanto a la primera etapa acá se encuentran los pasos que realicé:
