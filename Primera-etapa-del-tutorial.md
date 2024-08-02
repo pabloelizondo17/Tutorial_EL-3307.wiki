@@ -9,13 +9,12 @@ Instalé las dos extensiones necesarias, tanto la de Lushay Code como la de Veri
 # Instalación de OSS-Cad-Suite
 También descargué el archivo para instalar el OSS-Cad-Suite y lo guardé en el disco:
 
-![image](https://github.com/user-attachments/assets/39e30877-e244-4c17-817f-7ed037f08cdf)
-![image](https://github.com/user-attachments/assets/94a0c15a-40d7-4315-86ee-c257e6bb4bdb)
+![image](https://github.com/user-attachments/assets/1dbd69a4-1838-43fe-a411-019335d09472)
 
 # Configuración de Lushay Code
 Configuré la extensión con la dirección de la carpeta bin del OSS-Cad-Suite, tuve que relizarlo dos veces porque tenía problemas con la dirección de la carpeta pero al final quedó bien.
 
-![image](https://github.com/user-attachments/assets/41367511-459d-490e-993f-ae027325acd7)
+![image](https://github.com/user-attachments/assets/7e9dc1eb-e8e5-4e0e-861e-9935ea40da4a)
 
 En cuanto a la configuración del driver del USB de mi computadora, este paso no aplicaría pues no cuento con el dispositivo que pide ahí para conectar y configurarlo.
 
