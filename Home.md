@@ -5,3 +5,4 @@ Hola, acá voy a ir describiendo el proceso de ejecución del tutorial. Al mismo
 Etapas del tutorial:
 
 1. [Primera etapa: Instalación de herramientas](https://github.com/pabloelizondo17/Tutorial_EL-3307/wiki/Primera-etapa-del-tutorial)
+2. [Segunda etapa: Uso del toolchain](https://github.com/pabloelizondo17/Tutorial_EL-3307/wiki/Segunda-etapa-del-tutorial)
