@@ -10,4 +10,7 @@ Luego ejecuté los comandos que vienen en el video tutorial, en el "make synth" 
 
 Así quedó la carpeta del diseño tras el proceso:
 
+![image](https://github.com/user-attachments/assets/98c2157f-1c5e-4707-b52a-955882c6af51)
+
+
 
